@@ -1,4 +1,3 @@
-# Bolukan's Internet Of Things
 ### Boards
 [[ESP8266]]  
 [[ESP32]] 
