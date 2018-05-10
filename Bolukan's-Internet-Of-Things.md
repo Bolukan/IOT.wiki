@@ -1,6 +1,6 @@
 ### Boards
-[[ESP8266||Boards ESP8266]]  
-[[ESP32||Boards ESP32]]  
+[[ESP8266]]  
+[[ESP32]]  
 [[Raspberry]]  
 
 ### Input Sensors
