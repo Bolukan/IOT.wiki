@@ -21,7 +21,7 @@ D1 Mini Pro has more memory (16M)
 | ---: | --- | --- | --- |
 | RST | Reset | RST | |
 | A0 | Analog input, max 3.3V input | A0 |  |
-| D0 | IO | GPIO16 |  |
+| D0 | IO | GPIO16 | To use deepsleep connect with RST |
 | D5 | IO, SCK | GPIO14 |  |
 | D6 | IO, MISO | GPIO12 |  |
 | D7 | IO, MOSI | GPIO13 |  |
