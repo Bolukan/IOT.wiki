@@ -18,4 +18,5 @@ Raspberry Pi Zero Wifi
 # Output Peripherals
 [[OLED SSD1306 SPI]] 0,96" 128x64  
 [[PCA9685]] 16 Channel 12-bit PWM/Servo Driver  
+[[SG90]] Servo
 [[Serial]] (TX/RX)  
