@@ -1,6 +1,6 @@
 # Boards
 ### ESP8266
-[[D1 Mini]]
+[[D1 Mini R2]]
 ### ESP32
 ### Raspberry
 Raspberry Pi 3B  
