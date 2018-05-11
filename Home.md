@@ -12,5 +12,5 @@ Raspberry Pi Zero Wifi
 [[TCS34725]] Color
 
 # Output Peripherals
-[[OLED SPI]] 0,96" 128x64  
+[[OLED SSD1306 SPI]] 0,96" 128x64  
 [[Serial]] (TX/RX)  
