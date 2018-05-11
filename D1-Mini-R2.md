@@ -1,4 +1,4 @@
-### Specifications D1 Mini R2  
+### Specifications  
 [Wemos site](https://wiki.wemos.cc/products:d1:d1_mini)  
 Chip: ESP-8266EX  
 Pins compatible with Nodemcu v0.9  
@@ -14,7 +14,7 @@ D1 Mini R1 has other pin layout
 D1 Mini Pro has more memory (16M)   
 [AliExpress link](https://www.aliexpress.com/item/ESP8266-ESP-12-USB-WeMos-D1-Mini-WIFI-Development-Board-D1-Mini-NodeMCU-Lua-IOT-Board/32788532951.html)
 
-### Information:
+### Datasheets  
 <img src="https://github.com/Bolukan/IOT/blob/master/Boards/ESP82622%20D1%20Mini/ESP8266-ESP-12F-D1-Mini.png"  alt="D1 Mini front and back" width="512px"/>
 
 | Pin | Function | ESP-8266 Pin | Remarks |
