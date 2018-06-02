@@ -1,7 +1,13 @@
 # Boards
 ### ESP8266
-[[D1 Mini R2]]
+[[D1 Mini R2]]  
+[[NodeMCU v3]]  
+
 ### ESP32
+[[MH-ET LIVE ESP32]]  
+[[DOIT ESP32]] (GOOUUU TECH)  
+[[ESP-32F board]]  
+
 ### Raspberry
 Raspberry Pi 3B  
 Raspberry Pi Zero Wifi  
