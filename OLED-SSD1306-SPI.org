@@ -1,0 +1,21 @@
+*** Purpose
+0.96 inch OLED screen
+
+*** Identifiers
+SSD1306 
+
+*** Datasheets
+[[https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf][Solomon Systech SSD1306]]  
+| # | Name | Alternative names | Description |  
+| 1 | GND |               | Ground       |
+| 2 | VCC |               | Power supply |
+| 3 | D0  | SCL, CLK, SCK | Clock        |
+| 4 | D1  | SDA, MOSI | Data |
+| 5 | RES | RST, Reset | Rest |
+| 6 | DC  | A0 | Data/Command |
+| 7 | CS  |  | Chip select |
+
+Chipset: SSD1306  
+Size: Length 27.8mm x Width 27.3mm x Thickness 4.3mm  
+Power: 3.3V-5V  
+Special: Version with 3-wire SPI, 4 wire SPI, IIC  
