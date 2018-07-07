@@ -1,8 +1,12 @@
 *** Purpose
-0.96 inch OLED screen
+0.96 inch OLED screen 128x64
+| Chipset | SSD1306 |
+| Size | Length 27.8mm x Width 27.3mm x Thickness 4.3mm |
+| Power | 3.3V-5V |
+| Special | Version with 3-wire SPI, 4 wire SPI, IIC |
 
 *** Identifiers
-SSD1306 
+SSD1306  
 
 *** Datasheets
 [[https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf][Solomon Systech SSD1306]]  
@@ -14,8 +18,3 @@ SSD1306
 | 5 | RES | RST, Reset | Rest |
 | 6 | DC  | A0 | Data/Command |
 | 7 | CS  |  | Chip select |
-
-Chipset: SSD1306  
-Size: Length 27.8mm x Width 27.3mm x Thickness 4.3mm  
-Power: 3.3V-5V  
-Special: Version with 3-wire SPI, 4 wire SPI, IIC  
